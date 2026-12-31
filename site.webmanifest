@@ -1,0 +1,29 @@
+{
+  "name": "JuggyBob",
+  "short_name": "JuggyBob",
+  "description": "Eleven independent software projects by Ivan, published as JuggyBob.",
+  "start_url": "/",
+  "display": "minimal-ui",
+  "background_color": "#101014",
+  "theme_color": "#101014",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
